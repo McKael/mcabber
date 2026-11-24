@@ -4059,7 +4059,7 @@ static void scr_handle_tab(gboolean fwd)
       scr_LogPrint(LPRINT_NORMAL, "I cannot complete that...");
       return;
     }
-    if (!alias)
+    if (!alias && !completion_started)
       compl_categ = com->completion_flags[nrow-1];
     else
       compl_categ = 0;
